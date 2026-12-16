@@ -1,41 +1,11 @@
 {
   "files": [
     {
-      "id": "gofile:bab728d1-7953-4e7e-86bb-ca67cc46ed28",
-      "item_id": "bab728d1-7953-4e7e-86bb-ca67cc46ed28",
-      "name": "Sample.mkv",
-      "size": "6.96 MB"
-    },
-    {
       "id": "gofile:d663d4f6-e125-4642-af22-ce8d3288fd4a",
       "item_id": "d663d4f6-e125-4642-af22-ce8d3288fd4a",
       "name": "Bikini Summer 3 South Beach Heat 1997 1080p WEB-DL HEVC x265 BONE.mkv",
       "size": "1202.26 MB"
-    },
-    {
-      "id": "gofile:d8c855c5-39ac-4037-9025-4a2beeb1dc61",
-      "item_id": "d8c855c5-39ac-4037-9025-4a2beeb1dc61",
-      "name": "GER.srt",
-      "size": "0.05 MB"
-    },
-    {
-      "id": "gofile:b189a83e-3ea0-4229-a48b-0f9cc8d77830",
-      "item_id": "b189a83e-3ea0-4229-a48b-0f9cc8d77830",
-      "name": "SPA.srt",
-      "size": "0.05 MB"
-    },
-    {
-      "id": "gofile:b0a15bb9-0046-4e63-a799-4157b2657f85",
-      "item_id": "b0a15bb9-0046-4e63-a799-4157b2657f85",
-      "name": "TUR.srt",
-      "size": "0.05 MB"
-    },
-    {
-      "id": "gofile:8db63ff2-38c7-4aba-8a7b-50ddd2d688b5",
-      "item_id": "8db63ff2-38c7-4aba-8a7b-50ddd2d688b5",
-      "name": "ITA.srt",
-      "size": "0.06 MB"
     }
   ],
-  "updated_at": 1797342561
+  "updated_at": 1797409632
 }
